@@ -21,11 +21,11 @@ Environment
 
 --------------------------------------------
 Directory tree
-Base dir: match_enging
+Base dir: match_engine
 --------------------------------------------
-match_enging
+match_engine
     /librdkafka
-    /match_enging
+    /match_engine
 
 
 
