@@ -21,11 +21,11 @@ Environment
 
 --------------------------------------------
 Directory tree
-Base dir: viabtc_exchange
+Base dir: match_enging
 --------------------------------------------
-viabtc_exchange
+match_enging
     /librdkafka
-    /viabtc_exchange_server
+    /match_enging
 
 
 
@@ -34,7 +34,7 @@ Note: SEE 'Installation' first
 
 
 --------------------------------------------
-ViaBTC
+MatchEngine
 --------------------------------------------
 https://github.com/aneepct/match_engine
 
