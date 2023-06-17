@@ -105,6 +105,20 @@ $ sudo apt-get install libmpdec-dev
 $ sudo apt-get install libev-dev
 $ sudo apt-get install liblz4-dev
 
+------------------------------------
+Extra for Ubuntu 22.04 - LTS
+------------------------------------
+$ sudo apt install librtmp-dev
+$ sudo apt install libdap-dev
+$ sudo apt install libldap-dev
+$ sudo apt install liblgss-dev
+$ sudo apt install libgss-dev
+$ sudo apt install libsasl2-dev
+$ sudo apt install libnghttp2-dev
+$ sudo apt install libssh-dev
+$ sudo apt install libbrothlidec-dev
+$ sudo apt install libbrotli-dev
+$ sudo apt install libpsl-dev
 
 $ sudo apt-get update
 $ sudo apt-get install \
