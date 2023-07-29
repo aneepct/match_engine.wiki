@@ -93,7 +93,8 @@ sentinel monitor mymaster 127.0.0.1 6379 2
 redis-sentinel   /usr/local/redis-ms/26381/sentinel.conf &
 redis-sentinel   /usr/local/redis-ms/26382/sentinel.conf &
 redis-sentinel   /usr/local/redis-ms/26383/sentinel.conf &
-
+// To check if sentinel is listening to the port
+redis-cli -p 5000
 
 --------------------------------------------
 Installation
