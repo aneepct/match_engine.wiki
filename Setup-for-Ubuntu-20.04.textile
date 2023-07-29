@@ -5,10 +5,10 @@ MatchEngine build & HTTP-RPC API test guide
 Donation
 If this project help you reduce time to develop, you can give me a cup of coffee :)
 
-(USDT - ERC20) -> 0X27f2fc6CdCE6b97E74c00AEC69B39eAC7a812BD6
-(USDT - TRC20) -> TS8UAjuvjgDtABEeLevNKjqyWLTooh7mub
-(Bitcoin) -> bc1q7v06hesr6hz3de2p2v7nxwdv37lw52le9e438m
-(Ethereum) -> 0X27f2fc6CdCE6b97E74c00AEC69B39eAC7a812BD6
+(USDT - ERC20) -> 0x5CAa5878223932Ce0c97A2D4Af4Ef8Ae7Ba6B972
+(USDT - TRC20) -> TX2xHohyaBdEpRYDKJLoZdpBeQEraXBkXN
+(Bitcoin) -> bc1q5ty2d3anpxysc233rzsgej7hcd3fznw0nywg2u
+(Ethereum) -> 0x5CAa5878223932Ce0c97A2D4Af4Ef8Ae7Ba6B972
 
 
 
